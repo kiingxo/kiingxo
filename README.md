@@ -1,6 +1,6 @@
 # Israel Soyombo · Senior Software Engineer
 
-I build backend, mobile, ML and AI systems in Go, Python, TypeScript and Flutter. MSc AI @ University of Salford.
+I build backend, mobile, ML and AI systems in Go, Python, Java, TypeScript and Flutter. MSc AI @ University of Salford.
 
 - **[Leverage](https://leverage.blueprintlabsai.tech/)**: trading-intelligence platform coordinating specialised AI agents (built at [Blueprint Labs](https://blueprintlabsai.tech/), which I founded)
 - **[slash-ai](https://github.com/kiingxo/slash-ai)**: AI workspace for shipping GitHub changes and monitoring VPS infrastructure (Flutter)

@@ -1,9 +1,13 @@
-# Israel Soyombo · Senior Software Engineer
+### Seun ♚
 
-I build backend, mobile, ML and AI systems in Go, Python, Java, TypeScript and Flutter. MSc AI @ University of Salford.
+Software engineer and applied AI researcher (MSc Artificial Intelligence, University of Salford). I build production backend systems and LLM/agent infrastructure focused on reliability, observability, and grounded reasoning.
 
-- **[Leverage](https://leverage.blueprintlabsai.tech/)**: trading-intelligence platform coordinating specialised AI agents (built at [Blueprint Labs](https://blueprintlabsai.tech/), which I founded)
-- **[slash-ai](https://github.com/kiingxo/slash-ai)**: AI workspace for shipping GitHub changes and monitoring VPS infrastructure (Flutter)
-- **[Ai-Research-and-experiments](https://github.com/kiingxo/Ai-Research-and-experiments)**: agent, retrieval and memory experiments, failures included
+**Selected work**
+- **Banking & payments:** host-to-host payment rails, interbank transfer services, and backend/mobile systems for a 10M+ download banking app.
+- **Clinical platforms & medical AI:** a 15-microservice multi-tenant hospital platform live across ~20 hospitals, alongside in-house X-ray, CT, and MRI imaging agents using LoRA/QLoRA fine-tuning and RAG.
+- **Multi-agent & real-time systems:** concurrent Go orchestration systems pairing LLM reasoning with deterministic execution checks, step-level tracing, and persistent memory.
+- **Research & evaluation:** auditable clinical reasoning agents grounded in PubMed and NICE sources, and software-engineering evaluation for frontier AI labs.
 
-**Stack:** Go · Python · TypeScript · Flutter · LLM agents · RAG · evals
+**Stack:** Java · Go · Python · TypeScript · Spring Boot · PostgreSQL · Docker · Linux · LoRA/QLoRA · RL · RAG
+
+[Download Resume (PDF)](https://github.com/kiingxo/kiingxo/raw/main/Israel_Soyombo_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/israel-soyombo-423041177)
